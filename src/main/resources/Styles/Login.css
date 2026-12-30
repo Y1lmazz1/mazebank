@@ -1,0 +1,113 @@
+.login_container {
+    -fx-background-color: #F4F6F5;
+    -fx-font-family: "Segoe UI", "Calibri", sans-serif;
+}
+
+.login-logo_container {
+    -fx-background-color: linear-gradient(to bottom right, #0F2E1A, #1E5631);
+    -fx-alignment: center;
+    -fx-spacing: 12;
+    -fx-effect: dropshadow(gaussian, rgba(15, 46, 26, 0.25), 16, 0, 4, 0);
+}
+
+.login-logo_container Text {
+    -fx-font-size: 2.2em;
+    -fx-font-weight: bold;
+    -fx-fill: #FFFFFF;
+}
+
+.login-logo_container FontAwesomeIconView {
+    -fx-fill: #ECF39E;
+}
+
+.icon {
+    -fx-fill: #ECF39E;
+    -fx-font-size: 36px;
+}
+
+.account_selector {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #D1DBD5;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-pref-height: 36;
+    -fx-cursor: hand;
+}
+
+.account_selector .label {
+    -fx-text-fill: #133A22;
+    -fx-font-size: 1.05em;
+    -fx-font-weight: bold;
+}
+
+.account_selector .arrow {
+    -fx-background-color: #133A22;
+}
+
+#choice-prompt_text {
+    -fx-font-weight: normal;
+    -fx-fill: #5F6E67;
+}
+
+#choice-box-popup-menu {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #D1DBD5;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.login_form_container {
+    -fx-spacing: 14;
+    -fx-alignment: TOP_LEFT;
+    -fx-padding: 10 20 10 20;
+}
+
+.login_form_container Label {
+    -fx-font-size: 1.05em;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1A2420;
+}
+
+.input_field {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #D1DBD5;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-pref-height: 40;
+    -fx-padding: 0 12 0 12;
+    -fx-font-size: 1.1em;
+    -fx-text-fill: #1A2420;
+}
+
+.input_field:focused {
+    -fx-border-color: #1E5631;
+    -fx-border-width: 1.5;
+    -fx-effect: dropshadow(gaussian, rgba(30, 86, 49, 0.15), 8, 0, 0, 0);
+}
+
+.login_form_container Button {
+    -fx-background-color: linear-gradient(to right, #133A22, #1E5631);
+    -fx-text-fill: #FFFFFF;
+    -fx-pref-width: 350;
+    -fx-pref-height: 42;
+    -fx-font-size: 1.15em;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(19, 58, 34, 0.25), 10, 0, 0, 3);
+}
+
+.login_form_container Button:hover {
+    -fx-background-color: linear-gradient(to right, #184A2B, #256B3D);
+    -fx-cursor: hand;
+}
+
+.login_form_container Button:pressed {
+    -fx-background-color: #0F2E1A;
+}
+
+.error_lbl {
+    -fx-text-fill: #DC2626;
+    -fx-font-size: 0.95em;
+    -fx-font-weight: bold;
+}

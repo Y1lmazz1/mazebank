@@ -1,0 +1,23 @@
+.clients_countaier {
+    -fx-background-color: #F4F6F5;
+    -fx-font-family: "Segoe UI", "Calibri", sans-serif;
+    -fx-padding: 16;
+}
+
+.clients_countaier Text {
+    -fx-fill: #1A2420;
+    -fx-font-size: 1.8em;
+    -fx-font-weight: bold;
+}
+
+.clients_countaier .list-view {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+    -fx-padding: 6 0 6 0;
+}
+
+.clients_countaier .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #1A2420;
+    -fx-padding: 6 0 6 0;
+}

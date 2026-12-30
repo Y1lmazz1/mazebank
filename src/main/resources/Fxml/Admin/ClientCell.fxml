@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIconView?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+
+<AnchorPane prefHeight="50.0" prefWidth="750.0" styleClass="client_cell_contaier" stylesheets="@../../Styles/ClientCell.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" >
+    <FontAwesomeIconView glyphName="USER" layoutX="14.0" layoutY="30.0" size="20" AnchorPane.leftAnchor="14.0" AnchorPane.topAnchor="14.0" />
+    <HBox layoutX="60.0" layoutY="-16.0" prefHeight="40.0" prefWidth="550.0" AnchorPane.leftAnchor="60.0" AnchorPane.topAnchor="5.0">
+        <Label fx:id="fName_lbl" text="Yılmaz" />
+        <Label fx:id="lName_lbl" layoutX="10.0" layoutY="10.0" text="Arslantürk" />
+        <Label fx:id="pAddress_lbl" layoutX="38.0" layoutY="10.0" text="\@Yarlan05" />
+        <Label fx:id="ch_acc_lbl" layoutX="66.0" layoutY="10.0" styleClass="acc_display_lbl" text="123456789" />
+        <Label fx:id="sv_acc_lbl" layoutX="94.0" layoutY="10.0" styleClass="acc_display_lbl" text="789456123" />
+        <Label fx:id="date_lbl" layoutX="215.0" layoutY="10.0" text="22-03-2004" />
+    </HBox>
+    <Button fx:id="delete_btn" layoutX="664.0" layoutY="11.0" mnemonicParsing="false" styleClass="delete_btn" text="Delete" AnchorPane.rightAnchor="14.0">
+        <graphic>
+          <FontAwesomeIconView glyphName="WINDOW_CLOSE_ALT" size="17" />
+        </graphic>
+    </Button>
+</AnchorPane>

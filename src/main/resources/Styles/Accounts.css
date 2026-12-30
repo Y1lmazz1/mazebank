@@ -1,0 +1,68 @@
+.accounts_view_container {
+    -fx-background-color: #F4F6F5;
+    -fx-font-family: "Segoe UI", "Calibri", sans-serif;
+    -fx-padding: 16;
+}
+
+.accounts_view_container Text {
+    -fx-fill: #1A2420;
+    -fx-font-size: 1.35em;
+    -fx-font-weight: bold;
+}
+
+.accounts_view_container VBox {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 14;
+    -fx-border-width: 1;
+    -fx-border-color: #E2E8E5;
+    -fx-border-radius: 14;
+    -fx-padding: 18;
+    -fx-spacing: 14;
+    -fx-effect: dropshadow(gaussian, rgba(16, 42, 24, 0.06), 12, 0, 0, 3);
+}
+
+.accounts_view_container VBox Text {
+    -fx-fill: #5F6E67;
+    -fx-font-size: 1.1em;
+    -fx-font-weight: normal;
+}
+
+.accounts_view_container VBox Label {
+    -fx-font-size: 1.15em;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1A2420;
+}
+
+.accounts_view_container TextField {
+    -fx-font-weight: normal;
+    -fx-pref-height: 40;
+    -fx-background-color: #F8FAF9;
+    -fx-border-color: #D1DBD5;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 0 12 0 12;
+    -fx-font-size: 1.05em;
+    -fx-text-fill: #1A2420;
+}
+
+.accounts_view_container TextField:focused {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #1E5631;
+    -fx-border-width: 1.5;
+}
+
+.accounts_view_container Button {
+    -fx-background-color: linear-gradient(to right, #133A22, #1E5631);
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(19, 58, 34, 0.22), 8, 0, 0, 3);
+    -fx-font-weight: bold;
+    -fx-font-size: 1.15em;
+    -fx-pref-height: 40;
+    -fx-padding: 0 18 0 18;
+    -fx-text-fill: #FFFFFF;
+}
+
+.accounts_view_container Button:hover {
+    -fx-background-color: linear-gradient(to right, #184A2B, #256B3D);
+    -fx-cursor: hand;
+}

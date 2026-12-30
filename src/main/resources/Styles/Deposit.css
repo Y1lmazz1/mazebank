@@ -1,0 +1,78 @@
+.deposit_container {
+    -fx-background-color: #F4F6F5;
+    -fx-font-family: "Segoe UI", "Calibri", sans-serif;
+    -fx-padding: 16;
+}
+
+.search_box {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12;
+    -fx-border-color: #E2E8E5;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+    -fx-padding: 14 16 14 16;
+    -fx-spacing: 12;
+    -fx-effect: dropshadow(gaussian, rgba(16, 42, 24, 0.06), 10, 0, 0, 3);
+}
+
+.deposit_container Text {
+    -fx-font-size: 1.25em;
+    -fx-font-weight: bold;
+    -fx-fill: #1A2420;
+    -fx-text-fill: #1A2420;
+}
+
+.deposit_container TextField {
+    -fx-pref-height: 38;
+    -fx-background-color: #F8FAF9;
+    -fx-border-color: #D1DBD5;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 0 12 0 12;
+    -fx-font-size: 1.05em;
+    -fx-text-fill: #1A2420;
+}
+
+.deposit_container TextField:focused {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #1E5631;
+    -fx-border-width: 1.5;
+}
+
+.deposit_container Button {
+    -fx-background-color: linear-gradient(to right, #133A22, #1E5631);
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(19, 58, 34, 0.22), 8, 0, 0, 3);
+    -fx-font-size: 1.15em;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+    -fx-pref-width: 200;
+    -fx-pref-height: 40;
+}
+
+.deposit_container Button:hover {
+    -fx-background-color: linear-gradient(to right, #184A2B, #256B3D);
+    -fx-cursor: hand;
+}
+
+.deposit_container .list-view {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+}
+
+.deposit_container .list-cell {
+    -fx-padding: 8 0 8 0;
+    -fx-background-color: transparent;
+}
+
+.deposit_box {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 14;
+    -fx-border-color: #E2E8E5;
+    -fx-border-radius: 14;
+    -fx-border-width: 1;
+    -fx-padding: 20;
+    -fx-spacing: 16;
+    -fx-effect: dropshadow(gaussian, rgba(16, 42, 24, 0.06), 12, 0, 0, 3);
+}

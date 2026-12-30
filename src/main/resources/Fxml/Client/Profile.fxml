@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="750.0" prefWidth="875.0" styleClass="accounts_view_container" stylesheets="@../../Styles/Accounts.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.mazebank.Controllers.Client.ProfileController">
+   <children>
+      <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Profil ve Guvenlik" AnchorPane.leftAnchor="20.0" AnchorPane.topAnchor="24.0" />
+      <VBox prefWidth="400.0" AnchorPane.leftAnchor="20.0" AnchorPane.topAnchor="70.0">
+         <children>
+            <Label text="Musteri Bilgileri" />
+            <Text text="Ad Soyad:" />
+            <Label fx:id="profile_name_lbl" text="-" />
+            <Text text="Payee / E-posta Adresi:" />
+            <Label fx:id="profile_address_lbl" text="-" />
+            <Text text="Katilim Tarihi:" />
+            <Label fx:id="profile_date_lbl" text="-" />
+         </children>
+      </VBox>
+      <VBox prefWidth="400.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="70.0">
+         <children>
+            <Label text="Sifre Degistir" />
+            <Text text="Yeni Sifre:" />
+            <PasswordField fx:id="new_password_fld" promptText="Yeni sifrenizi girin" />
+            <Text text="Yeni Sifre (Tekrar):" />
+            <PasswordField fx:id="confirm_password_fld" promptText="Sifreyi tekrar girin" />
+            <Label fx:id="profile_status_lbl" text="" />
+            <Button fx:id="update_password_btn" mnemonicParsing="false" text="Sifreyi Guncelle" />
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

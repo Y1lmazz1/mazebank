@@ -1,0 +1,46 @@
+.cell_container {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12;
+    -fx-border-color: #E2E8E5;
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+    -fx-padding: 8 14 8 14;
+    -fx-effect: dropshadow(gaussian, rgba(16, 42, 24, 0.06), 8, 0, 0, 2);
+}
+
+.trans_icon_contaier {
+    -fx-background-color: #EEF7F1;
+    -fx-background-radius: 10;
+    -fx-alignment: center;
+    -fx-spacing: 5;
+    -fx-padding: 6;
+}
+
+.trans_date_lbl {
+    -fx-text-fill: #6B7B73;
+    -fx-font-weight: bold;
+    -fx-font-size: 0.95em;
+}
+
+.trans_pAdresss_lbl {
+    -fx-text-fill: #1A2420;
+    -fx-font-weight: bold;
+    -fx-font-size: 1.05em;
+}
+
+.cell_container Line {
+    -fx-stroke: #E2E8E5;
+}
+
+.trans_amount_lbl {
+    -fx-background-color: #133A22;
+    -fx-background-radius: 8;
+    -fx-text-fill: #FFFFFF;
+    -fx-padding: 6 12 6 12;
+    -fx-font-weight: bold;
+    -fx-font-size: 1.05em;
+}
+
+.trans_amount_lbl FontAwesomeIconView {
+    -fx-fill: #FFFFFF;
+}

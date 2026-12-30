@@ -1,0 +1,50 @@
+.client_cell_contaier {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12;
+    -fx-border-color: #E2E8E5;
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+    -fx-padding: 10 16 10 16;
+    -fx-effect: dropshadow(gaussian, rgba(16, 42, 24, 0.06), 10, 0, 0, 3);
+}
+
+.client_cell_contaier FontAwesomeIconView {
+    -fx-fill: #1E5631;
+}
+
+.client_cell_contaier HBox {
+    -fx-spacing: 15;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.client_cell_contaier HBox Label {
+    -fx-text-fill: #1A2420;
+    -fx-font-size: 1.1em;
+    -fx-font-weight: bold;
+}
+
+.acc_display_lbl {
+    -fx-font-size: 1.05em;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1E5631;
+    -fx-background-color: #EEF7F1;
+    -fx-background-radius: 6;
+    -fx-padding: 3 8 3 8;
+}
+
+.delete_btn {
+    -fx-text-fill: #FFFFFF;
+    -fx-background-color: #DC2626;
+    -fx-background-radius: 8;
+    -fx-font-weight: bold;
+    -fx-padding: 6 12 6 12;
+}
+
+.delete_btn FontAwesomeIconView {
+    -fx-fill: #FFFFFF;
+}
+
+.delete_btn:hover {
+    -fx-background-color: #B91C1C;
+    -fx-cursor: hand;
+}

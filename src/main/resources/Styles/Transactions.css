@@ -1,0 +1,23 @@
+.transactions_container {
+    -fx-background-color: #F4F6F5;
+    -fx-font-family: "Segoe UI", "Calibri", sans-serif;
+    -fx-padding: 16;
+}
+
+.transactions_container Text {
+    -fx-fill: #1A2420;
+    -fx-font-size: 2.1em;
+    -fx-font-weight: bold;
+}
+
+.transactions_container .list-view {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+    -fx-padding: 8 4 8 4;
+}
+
+.transactions_container .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 6 0 6 0;
+    -fx-pref-width: 800;
+}
